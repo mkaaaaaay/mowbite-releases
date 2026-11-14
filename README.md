@@ -4,7 +4,7 @@ Release files of MowBite OS. Mowers read `index/index.json` and its signature; e
 
 ## Licenses
 
-Each component has its own license, named in its bundle and in the notes of its release:
+Each component has its own license:
 
 - mowbite-os and mowbite-host: PolyForm Strict 1.0.0 (LICENSE in this repository)
 - app, planner: PolyForm Noncommercial 1.0.0, in their bundles
