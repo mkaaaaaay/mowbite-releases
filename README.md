@@ -197,10 +197,11 @@ of its root file system, the keys of the installer in
 
 Each component has its own license:
 
-- mowbite-os and mowbite-host: PolyForm Strict 1.0.0 ([LICENSE](LICENSE) in this repository)
+- the files of this repository and the bundles of mowbite-os and mowbite-host: GNU Affero General Public License
+  v3.0 (AGPL-3.0-only, [LICENSE](LICENSE) in this repository), bundles published earlier under PolyForm Strict as well
 - app, planner: PolyForm Noncommercial 1.0.0, in their bundles
 
-Commercial use of any of them needs a separate license from the licensor, for contact see the profile of
+For terms other than these a separate license is available from the licensor, for contact see the profile of
 [mkaaaaaay](https://github.com/mkaaaaaay). Everything here comes without any warranty.
 
 Bundles also bring programs of others under their own licenses. They are named in
