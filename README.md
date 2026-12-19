@@ -31,8 +31,8 @@ files a mower with [MowBite OS](https://github.com/mkaaaaaay/mowbite-os) install
 planner and the base system for a new mower.
 
 You do not download anything here by hand. The
-[MowBite OS installer](https://github.com/mkaaaaaay/mowbite-installer) fetches what a new mower needs, and a mower
-that runs MowBite OS looks here for updates by itself. Both check the signature of every file before they use it.
+[MowBite OS installer](https://github.com/mkaaaaaay/airseekers-tron-installer) fetches what a new mower needs, and a
+mower that runs MowBite OS looks here for updates by itself. Both check the signature of every file before they use it.
 
 > [!NOTE]
 > **Preview.** So far every release here is a preview. MowBite OS is at an early stage and things still change.
@@ -174,17 +174,19 @@ ssh-keygen -Y verify -f allowed_signers -I mowbite -n mowbite-os \
 The keys of MowBite OS are in
 [allowed_signers](https://github.com/mkaaaaaay/mowbite-os/blob/main/platform/tron/rootfs/files/etc/mowbite/allowed_signers)
 of its root file system, the keys of the installer in
-[keys/allowed_signers](https://github.com/mkaaaaaay/mowbite-installer/blob/main/keys/allowed_signers).
+[keys/allowed_signers](https://github.com/mkaaaaaay/airseekers-tron-installer/blob/main/keys/allowed_signers).
 
 ## The MowBite project
 
+- [MowBite OS on mowbite.com](https://mowbite.com/mowbite-os/): what it does, setup and safety checks, with
+  pictures from the app.
 - [MowBite](https://github.com/mkaaaaaay/mowbite): the app on the mower, with live dashboard, map editor, recording
   areas by driving, schedule and history. Also on
   [Google Play](https://play.google.com/store/apps/details?id=io.github.mkaaaaaay.mowbite).
 - [MowBite OS](https://github.com/mkaaaaaay/mowbite-os): the software that runs the mower: positioning, mowing,
   docking and updates.
-- [MowBite OS installer](https://github.com/mkaaaaaay/mowbite-installer): puts MowBite OS on an Airseekers Tron over
-  USB and takes it back to the vendor system.
+- [MowBite OS installer](https://github.com/mkaaaaaay/airseekers-tron-installer): puts MowBite OS on an Airseekers
+  Tron over USB and takes it back to the vendor system.
 - [MowBite Planner](https://github.com/mkaaaaaay/mowbite-planner): the mowing planner, it keeps the whole mower away
   from edges and obstacles, not just its middle.
 - [MowBite for Home Assistant](https://github.com/mkaaaaaay/mowbite-ha): Home Assistant integration for OpenMower
@@ -199,7 +201,8 @@ Each component has its own license:
 
 - the files of this repository and the bundles of mowbite-os and mowbite-host: GNU Affero General Public License
   v3.0 (AGPL-3.0-only, [LICENSE](LICENSE) in this repository), bundles published earlier under PolyForm Strict as well
-- app, planner: PolyForm Noncommercial 1.0.0, in their bundles
+- app: AGPL-3.0-only from app-63b65b6f1521 on, PolyForm Noncommercial 1.0.0 in the bundles before
+- planner: PolyForm Noncommercial 1.0.0 in the bundles published so far
 
 For terms other than these a separate license is available from the licensor, for contact see the profile of
 [mkaaaaaay](https://github.com/mkaaaaaay). Everything here comes without any warranty.
